@@ -1,0 +1,5 @@
+mesh,ell_mm,eta,steps,final_displacement_mm,initial_triangles,final_triangles,peak_load_kN,displacement_at_peak_mm,final_load_kN,logged_runtime_s,refinement_events,max_d_logged,case_path,solver
+adaptive_mesh,0.0150,0,1340,0.013400,1936,71525,0.53103300851,0.008710,0.328441537376,569.24,583,1.001964,adaptive_mesh/ell_00150_eta_0,Miehe_ell_00150_eta_0.py
+adaptive_mesh,0.0150,1e-6,1340,0.013400,1936,67979,0.532595765822,0.009830,0.340789486207,521.47,550,1.001896,adaptive_mesh/ell_00150_eta_1e-6,Miehe_ell_00150_eta_1e-6.py
+adaptive_mesh,0.0075,0,1480,0.014800,1936,40171,0.573638560539,0.010440,0.38603775093,392.57,627,1.004892,adaptive_mesh/ell_00075_eta_0,Miehe_adaptive_d_only.py
+adaptive_mesh,0.0075,1e-6,1480,0.014800,1936,39697,0.575026025627,0.010570,0.39133729478,394.84,646,1.004741,adaptive_mesh/ell_00075_eta_1e-6,Miehe_ell_00075_eta_1e-6.py
